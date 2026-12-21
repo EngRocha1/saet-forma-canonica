@@ -343,7 +343,7 @@ function sec5(pack) {
   }
   s.append(deduction([
     { h: "Conceito", text: "Cada passo de tempo repete Newton até o critério. A tabela da hematita lista ||R|| em toda iteração de todo passo deste horizonte. A razão é ||R||_{k+1} / ||R||_k, entre iterações consecutivas. Ela cai forte no começo e deixa de ser um teste de ordem 2." },
-    { h: "Referência", text: "Bathe (1996). A ordem da Tabela 4.1 continua sendo a conta logarítmica dos três últimos resíduos, não esta razão." },
+    { h: "Referência", text: "Bathe (1996). A coluna de razão exibe apenas o quociente linear entre iterações consecutivas, A ordem da Tabela 4.1 continua sendo a conta logarítmica dos três últimos resíduos." },
     { h: "Fórmula", tex: "\\rho_k = \\frac{\\|R\\|_{k+1}}{\\|R\\|_k}" },
     { h: "Substituição", text: "Hematita. Passos registrados: " + log.length + ". O passo de maior resíduo inicial está em t = " + (hem.newtonAt == null ? "—" : num(hem.newtonAt, 2)) + " h." }
   ]));
