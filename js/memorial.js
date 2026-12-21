@@ -319,7 +319,7 @@ function sec4(pack) {
     { h: "Substituição", node: grid("Tabela 4.1 — Newton, eliminação e ordem temporal", ["Substrato", "t do pior passo (h)", "||R||", "ordem", "resíduo da eliminação", "p temporal"], rows, true) }
   ]));
   const hem = pack.byKey.hematita;
-  s.append(el("p", "after", "Hematita, Δt = " + num(hem.dtHours, 2) + " h = " + num(hem.dtHours * 3600, 0) + " s. Passos do horizonte = " + hem.steps + ". A razão ||R||_{k+1} / ||R||_k² do PDF antigo não é constante e não é publicada aqui como prova."));
+  s.append(el("p", "after", "Hematita, Δt = " + num(hem.dtHours, 2) + " h = " + num(hem.dtHours * 3600, 0) + " s. Passos do horizonte = " + hem.steps + "."));
   return s;
 }
 
