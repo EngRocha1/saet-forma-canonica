@@ -273,7 +273,7 @@ function sec2(pack) {
   const census = Object.entries(mesh.census).map(([k, v]) => [k, String(v)]);
   s.append(deduction([
     { h: "Conceito", text: "O plano (r, z) é partido em quadriláteros bilineares de 4 nós. A integral usa 2×2 pontos de Gauss e o peso r. O núcleo é graduado: o primeiro intervalo na face quente vale " + num(mesh.dzTopTarget, 3) + " m. Cada subcamada de isolamento tem dois elementos, com nós próprios. Não há malha uniforme e não há média harmônica de face: cada elemento carrega o k do seu material." },
-    { h: "Referência", text: "Bathe (1996); Özisik (1993). Patankar (1980) é o volume finito do PDF de 4 de novembro. Este programa não usa essa discretização." },
+    { h: "Referência", text: "Bathe (1996); Özisik (1993). Patankar (1980)." },
     { h: "Fórmula", tex: "\\det J = \\frac{\\Delta r\\,\\Delta z}{4}, \\quad w_k = k\\, r\\, \\det J, \\quad w_m = \\rho c_p\\, r\\, \\det J, \\quad \\xi=\\eta=\\pm\\frac{1}{\\sqrt{3}}" },
     { h: "Substituição", text: g
       ? "Elemento do núcleo encostado no topo, r = 0. Δr = " + num(g.dr, 4) + " m; Δz = " + num(g.dz, 4) + " m; det = " + num(g.det, 6) + "; ξ = " + num(g.xi, 6) + "; r = " + num(g.r, 4) + " m; z = " + num(g.z, 4) + " m. w_k = " + num(g.wk, 6) + "; w_m = " + num(g.wm, 4) + ". Nós do domínio = " + mesh.nn + ". Intervalos: n_r = " + mesh.nr + ", n_z = " + mesh.nz + ". Menor elemento de isolamento = " + num(mesh.minLayerM, 4) + " m."
