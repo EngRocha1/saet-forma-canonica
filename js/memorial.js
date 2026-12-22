@@ -240,7 +240,7 @@ function headerBlock(pack) {
 function sec0(pack) {
   const s = section(0, "Natureza e escopo deste documento");
   s.append(deduction([
-    { h: "Conceito", text: "Este memorial documenta o modelo que esta página executa agora: condução axissimétrica em três leitos (areia de sílica, alumina calcinada e hematita), com carga resistiva de Robin no topo do núcleo. É um recorte público da dissertação em andamento no PPGEE/UFPI, feito para o XV CBPE. Não é o PDF de 4 de novembro de 2026 e não é o código Python da tese. O gás de um ciclo futuro não entra no leito." },
+    { h: "Conceito", text: "Este memorial documenta o modelo que esta página executa agora: condução axissimétrica em três leitos (areia de sílica, alumina calcinada e hematita), com carga resistiva de Robin no topo do núcleo. É um recorte público da dissertação em andamento no PPGEE/UFPI, feito para o XV CBPE." },
     { h: "Referência", text: "Rocha e Lira, demonstrador SAET, XV CBPE, 2026. O PDF antigo descrevia volumes finitos e atualização só pela diagonal. Esse método não está neste arquivo." },
     { h: "Fórmula", tex: "\\text{método} = \\text{Galerkin Q1} + \\text{Euler implícito} + \\text{Newton–Raphson em banda}" },
     { h: "Substituição", text: "Substratos nesta execução: " + pack.keys.map((k) => pack.byKey[k].core.name).join(", ") + ". Malha do domínio: " + pack.byKey.hematita.mesh.nn + " nós. Nenhum fator multiplica k." }
